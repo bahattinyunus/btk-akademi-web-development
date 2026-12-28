@@ -1,5 +1,8 @@
 # Web Geliştirme Temelleri
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Web Development Banner](assets/banner.png)
 
 <div align="center">
